@@ -7667,7 +7667,7 @@
   "current_mileage": 36000,
   "first_price": 295000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20179495": {
   "id": 20179495,
@@ -8967,7 +8967,7 @@
   "current_mileage": 14500,
   "first_price": 174900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20277775": {
   "id": 20277775,
@@ -8993,7 +8993,7 @@
   "current_mileage": 550,
   "first_price": 415000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20285614": {
   "id": 20285614,
@@ -9149,7 +9149,7 @@
   "current_mileage": 13900,
   "first_price": 194000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20295137": {
   "id": 20295137,
@@ -9617,7 +9617,7 @@
   "current_mileage": 60,
   "first_price": 559800.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20330940": {
   "id": 20330940,
@@ -13439,7 +13439,7 @@
   "current_mileage": 12500,
   "first_price": 455000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20544680": {
   "id": 20544680,
@@ -14557,7 +14557,7 @@
   "current_mileage": 9710,
   "first_price": 179900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20590887": {
   "id": 20590887,
@@ -14687,7 +14687,7 @@
   "current_mileage": 2580,
   "first_price": 195900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20594530": {
   "id": 20594530,
@@ -20511,7 +20511,7 @@
   "current_mileage": 9000,
   "first_price": 450000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20767730": {
   "id": 20767730,
@@ -21005,7 +21005,7 @@
   "current_mileage": 74000,
   "first_price": 157900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20785654": {
   "id": 20785654,
@@ -23969,7 +23969,7 @@
   "current_mileage": 19900,
   "first_price": 439900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20883372": {
   "id": 20883372,
@@ -24099,7 +24099,7 @@
   "current_mileage": 2222,
   "first_price": 248900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20884639": {
   "id": 20884639,
@@ -24177,7 +24177,7 @@
   "current_mileage": 5500,
   "first_price": 249000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20887217": {
   "id": 20887217,
@@ -24619,7 +24619,7 @@
   "current_mileage": 14000,
   "first_price": 190000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20896213": {
   "id": 20896213,
@@ -25555,7 +25555,7 @@
   "current_mileage": 5700,
   "first_price": 279000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20918559": {
   "id": 20918559,
@@ -26907,7 +26907,7 @@
   "current_mileage": 7000,
   "first_price": 434000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20952615": {
   "id": 20952615,
@@ -27193,7 +27193,7 @@
   "current_mileage": 11215,
   "first_price": 750000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20960161": {
   "id": 20960161,
@@ -27323,7 +27323,7 @@
   "current_mileage": 52500,
   "first_price": 173900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20962017": {
   "id": 20962017,
@@ -27479,7 +27479,7 @@
   "current_mileage": 1900,
   "first_price": 439900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20965771": {
   "id": 20965771,
@@ -27869,7 +27869,7 @@
   "current_mileage": 7000,
   "first_price": 799488.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20977807": {
   "id": 20977807,
@@ -27895,7 +27895,7 @@
   "current_mileage": 2799,
   "first_price": 579800.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20978215": {
   "id": 20978215,
@@ -28675,7 +28675,7 @@
   "current_mileage": 320,
   "first_price": 628000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20992556": {
   "id": 20992556,
@@ -28753,7 +28753,7 @@
   "current_mileage": 47000,
   "first_price": 137500.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20992762": {
   "id": 20992762,
@@ -28831,7 +28831,7 @@
   "current_mileage": 33500,
   "first_price": 69500.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "20993303": {
   "id": 20993303,
@@ -29195,7 +29195,7 @@
   "current_mileage": 670,
   "first_price": 474000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21004573": {
   "id": 21004573,
@@ -29351,7 +29351,7 @@
   "current_mileage": 24000,
   "first_price": 169000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21007829": {
   "id": 21007829,
@@ -29403,7 +29403,7 @@
   "current_mileage": 6000,
   "first_price": 499000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21009483": {
   "id": 21009483,
@@ -29611,7 +29611,7 @@
   "current_mileage": 80794,
   "first_price": 41000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21013413": {
   "id": 21013413,
@@ -29871,7 +29871,7 @@
   "current_mileage": 4900,
   "first_price": 379000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21019432": {
   "id": 21019432,
@@ -30105,7 +30105,7 @@
   "current_mileage": 17000,
   "first_price": 720900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21029708": {
   "id": 21029708,
@@ -30287,7 +30287,7 @@
   "current_mileage": 47350,
   "first_price": 137900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21035436": {
   "id": 21035436,
@@ -30651,7 +30651,7 @@
   "current_mileage": 6700,
   "first_price": 1770000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21043588": {
   "id": 21043588,
@@ -30963,7 +30963,7 @@
   "current_mileage": 10800,
   "first_price": 234900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21053198": {
   "id": 21053198,
@@ -31015,7 +31015,7 @@
   "current_mileage": 5900,
   "first_price": 420000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21054980": {
   "id": 21054980,
@@ -31067,7 +31067,7 @@
   "current_mileage": 7000,
   "first_price": 378000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21055722": {
   "id": 21055722,
@@ -31171,7 +31171,7 @@
   "current_mileage": 4000,
   "first_price": 174900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21061489": {
   "id": 21061489,
@@ -31223,7 +31223,7 @@
   "current_mileage": 1300,
   "first_price": 279900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21062955": {
   "id": 21062955,
@@ -31613,7 +31613,7 @@
   "current_mileage": 44500,
   "first_price": 575000.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21075351": {
   "id": 21075351,
@@ -31977,7 +31977,7 @@
   "current_mileage": 38268,
   "first_price": 99900.0,
   "notified": true,
-  "sold_notified": false
+  "sold_notified": true
  },
  "21086948": {
   "id": 21086948,
